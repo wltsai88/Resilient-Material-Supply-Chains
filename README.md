@@ -1,5 +1,7 @@
 # Resilient Material Supply Chains
 
+**Open data and research materials:** [CC BY 4.0](DATA_LICENSE.md) · **Source code:** [MIT](LICENSE)
+
 This repository creates 3,255 new synthetic material requests and 84 policy documents, evaluates nine configurations, logs evidence and decisions, and runs separate cost and bargaining models.
 Implementation scope: this repository implements the manuscript specification using newly generated synthetic records. The original generation script, exact policy/template text, original records, and random draw sequence are not included. Some manuscript counts differ from the computed outputs; the differences are recorded in `artifacts/results/paper_comparison.csv`. See `docs/PROVENANCE.md` before citing results.
 Quick start
@@ -73,6 +75,7 @@ Chinese usage guide: `README_zh-TW.md`.
 
 The public repository is https://github.com/wltsai88/Resilient-Material-Supply-Chains.
 
-Author-created synthetic data, generated results, and documentation are licensed under CC BY 4.0 (see DATA_LICENSE.md). Source code and executable scripts are licensed under MIT (see LICENSE). Third-party dependencies retain their respective licenses.
+- **Open data and research materials — [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).** This covers the author-created [synthetic requests, fictional policies, labels, and evaluation folds](artifacts/data), [experimental outputs, tables, and figures](artifacts/results), and [research documentation](docs). See the [data license and attribution guidance](DATA_LICENSE.md).
+- **Source code and executable scripts — [MIT](LICENSE).** Third-party dependencies retain their respective licenses.
 
 For citation details, see CITATION.cff. Cite the specific commit used for analysis. The manuscript is not distributed in this repository; its specification and SHA-256 are recorded in docs/SOURCE.json.
