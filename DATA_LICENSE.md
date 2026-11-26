@@ -20,5 +20,4 @@ identify the materials used.
 
 SPDX-License-Identifier: CC-BY-4.0
 
-Source code and executable scripts are licensed under [MIT](LICENSE).
 Third-party dependencies and content retain their respective licenses.
