@@ -1,6 +1,6 @@
 # 韌性材料供應鏈合成基準測試
 
-**開放資料與研究材料** [CC BY 4.0](DATA_LICENSE.md) ｜ **程式碼** [MIT](LICENSE)
+**開放資料與研究材料** [CC BY 4.0](DATA_LICENSE.md)
 
 本專案提供 3,255 筆合成材料申請、84 份虛構政策，以及分類、檢索、消融、證據缺漏、成本與談判模擬程式。
 
@@ -25,6 +25,5 @@ python -m unittest discover -s tests -v
 公開網址：https://github.com/wltsai88/Resilient-Material-Supply-Chains
 
 - **開放資料與研究材料**採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，涵蓋作者建立的[合成申請、虛構政策、標籤與評估分組](artifacts/data)、[實驗輸出、表格與圖表](artifacts/results)及[研究文件](docs)。授權範圍與署名方式見[資料授權說明](DATA_LICENSE.md)。
-- **程式碼與可執行腳本**採 [MIT](LICENSE)。第三方相依套件保留各自授權。
 
 引用資訊見 [CITATION.cff](CITATION.cff)。
