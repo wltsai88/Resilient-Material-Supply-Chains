@@ -1,5 +1,15 @@
 # Resilient Material Supply Chains
 
+## Phase 2 — Fixed review capacity
+
+[Download the Phase 2 evidence package](phase2/Phase2_Evidence.zip) · [Reproduction instructions and dataset terms](phase2/README.md)
+
+The archive contains code, protocol, predictions and checksums for 1,200 constructed material scenarios, 8,276 ShARC dialogues and 2,091 ContractNLI pairs. The external tasks test routing in separate domains. Material labels have no independent expert validation. The ShARC-derived tables carry CC BY-SA 3.0. See the package for attribution and other terms.
+
+SHA-256 `9b0c21d5542b4b46e1c533374e614be443485bf7bf47b68498f4ef914092be2e`
+
+## Original synthetic experiment
+
 **Open data and research materials:** [CC BY 4.0](DATA_LICENSE.md)
 
 This repository creates 3,255 new synthetic material requests and 84 policy documents, evaluates nine configurations, logs evidence and decisions, and runs separate cost and bargaining models.
