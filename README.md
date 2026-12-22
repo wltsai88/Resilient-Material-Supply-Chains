@@ -8,6 +8,16 @@ The archive contains code, protocol, predictions and checksums for 1,200 constru
 
 SHA-256 `9b0c21d5542b4b46e1c533374e614be443485bf7bf47b68498f4ef914092be2e`
 
+### Post hoc analysis for Table 9
+
+[Browse the code and results](phase2/crossed-replay/) · [Download the reproducible package](phase2/Crossed_replay.zip)
+
+The replay exchanges the hybrid and NLI selectors while keeping the action model fixed. At 80% automation, the hybrid made 88 errors on its own selection and 40 on the NLI selection. At full automation, NLI made eight more errors than the hybrid. Six targeted changes to the 60 stipulated labels could erase the gap at 80% automation. No independent product adjudication was performed.
+
+This supplement uses the saved predictions from [Phase 2 on Zenodo](https://doi.org/10.5281/zenodo.25155731) and is separate from that release. Run `python replay.py` from the extracted folder with Python 3 and NumPy.
+
+Supplement ZIP SHA-256 `89e6f6d45113073c133aa83896cf82dc3709f986ecb29bc64e10b8428a9a26ef`
+
 ## Original synthetic experiment
 
 **Open data and research materials:** [CC BY 4.0](DATA_LICENSE.md)

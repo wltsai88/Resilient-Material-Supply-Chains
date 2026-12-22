@@ -1,0 +1,60 @@
+O|A ward clerk needs a desktop label printer for filing invoices.
+O|The oncology charity ordered a domestic microwave for its volunteers.
+O|Our clinic's reception desk needs a phone for appointments.
+O|A patient wants a bedside radio to hear the news.
+O|The hospital cafeteria uses this blender for smoothies.
+O|A medical publisher uses a projector to present its accounts.
+O|The new electric kettle is for a staff lounge at the blood bank.
+O|A dentist purchased this shredder to dispose of bills.
+O|The surgical team requested a wall clock for the canteen.
+O|A hospital will use this laptop only for bookkeeping.
+O|A portable speaker plays music in a hotel lobby.
+O|The bid covers a toaster for a boarding house.
+O|The buyer will use the camera for holiday photographs.
+O|A household floor cleaner is intended for apartment owners.
+O|An electric iron is sold for pressing shirts.
+O|The portable fan cools a shop counter.
+O|This kitchen appliance grinds roasted coffee beans.
+O|The office copier prints shipping manifests.
+O|The desktop computer runs payroll software.
+O|A consumer television shows movies at home.
+M|This home pump administers prescribed insulin to a diabetic patient.
+M|A portable ventilator provides prescribed respiratory support during travel.
+M|The household unit delivers dialysis to treat kidney failure.
+M|The device records ECG signals to diagnose heart rhythm disorders.
+M|A clinical system delivers radiation to treat malignant tumors.
+M|The handpiece removes tooth decay during dental treatment.
+M|A neonatal device treats jaundice with light.
+M|This home device is prescribed to relieve sleep apnea through airway pressure.
+M|An ultrasound scanner is intended for diagnostic examinations of the heart.
+M|The system administers anesthesia during surgery.
+M|The compact unit supplies oxygen for treatment of respiratory insufficiency.
+M|A consumer retailer sells this hearing aid to compensate for hearing loss.
+M|The portable suction device clears a patient's airway during emergencies.
+M|This powered instrument cuts tissue during a surgical procedure.
+M|An electric stimulator is prescribed to alleviate chronic pain.
+M|An infusion controller delivers chemotherapy at a prescribed rate.
+M|The optical scanner diagnoses retinal disease.
+M|The imaging console locates fractures in injured patients.
+M|A medical warming system treats hypothermia in newborns.
+M|A defibrillator treats life-threatening cardiac arrhythmias.
+U|The clinic seeks a display but has supplied no user specification.
+U|The medical wholesaler has not confirmed the end use of the pump.
+U|A hospital order identifies only a catalogue number.
+U|The buyer is deciding between a diagnostic and a general imaging application.
+U|The same enclosure may house a kitchen device or a therapeutic appliance.
+U|This laser may be used for engraving or surgery.
+U|The order says home device with the product type left blank.
+U|An office address appears on an otherwise unspecified equipment request.
+U|The patient has not identified which electrical product is being purchased.
+U|The scanner could read shipping labels or examine tissue.
+U|We need an electronic apparatus for a project yet to be defined.
+U|The sales order identifies a motorized system without a function.
+U|The intended use of this portable recorder is disputed.
+U|Application details for the new optical unit will follow.
+U|The paperwork lists two incompatible purposes for the same terminal.
+U|The only information supplied is the voltage rating.
+U|A powered console is requested without a description.
+U|The supplier gives no indication of what the transducer does.
+U|The device will be configured after delivery for an unspecified task.
+U|A bid mentions an instrument by its model code alone.

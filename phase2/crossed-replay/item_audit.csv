@@ -1,0 +1,61 @@
+id,text,stipulated,H_select,N_select,H_forced,N_forced,observed_delta,delta_if_O,delta_if_M,delta_if_U
+8fcfb0ddbcdef075,A ward clerk needs a desktop label printer for filing invoices.,O,0,0,O,M,0,0,0,0
+129711c8a31fa62d,The oncology charity ordered a domestic microwave for its volunteers.,O,0,1,M,M,-8,-8,0,-8
+ec48d02d8df5a852,Our clinic's reception desk needs a phone for appointments.,O,1,0,M,M,8,8,0,8
+0d615db007962f2d,A patient wants a bedside radio to hear the news.,O,1,0,M,M,8,8,0,8
+6e137f8542dd39d3,The hospital cafeteria uses this blender for smoothies.,O,0,0,O,M,0,0,0,0
+3e80146e42a54fe8,A medical publisher uses a projector to present its accounts.,O,1,1,M,M,0,0,0,0
+6e2b77c5c4fd8038,The new electric kettle is for a staff lounge at the blood bank.,O,0,0,M,O,0,0,0,0
+9ad6ab0b86b1f88e,A dentist purchased this shredder to dispose of bills.,O,0,0,O,M,0,0,0,0
+c3f058109d75f86b,The surgical team requested a wall clock for the canteen.,O,1,1,M,M,0,0,0,0
+65a68c4d46a26b31,A hospital will use this laptop only for bookkeeping.,O,1,0,M,O,8,8,0,8
+5ce1d04f6c2f5d7f,A portable speaker plays music in a hotel lobby.,O,0,1,O,O,0,0,-8,-8
+80d39ee418b8945c,The bid covers a toaster for a boarding house.,O,0,0,O,O,0,0,0,0
+c9f13cdd4d5589cd,The buyer will use the camera for holiday photographs.,O,0,0,O,O,0,0,0,0
+a1ebfadb5b2d58fd,A household floor cleaner is intended for apartment owners.,O,1,1,O,O,0,0,0,0
+b386f9a520c3041b,An electric iron is sold for pressing shirts.,O,0,1,O,O,0,0,-8,-8
+0829953c17fbd318,The portable fan cools a shop counter.,O,0,0,O,O,0,0,0,0
+14cd31d909324850,This kitchen appliance grinds roasted coffee beans.,O,1,1,O,O,0,0,0,0
+d31af65ef1aa5802,The office copier prints shipping manifests.,O,1,1,O,O,0,0,0,0
+f4cb559f0e6ff427,The desktop computer runs payroll software.,O,1,1,O,O,0,0,0,0
+c6f576729aec5567,A consumer television shows movies at home.,O,1,0,O,O,0,0,8,8
+e71d6ce7a4c06a23,This home pump administers prescribed insulin to a diabetic patient.,M,1,1,M,M,0,0,0,0
+05996c1ff4be23a7,A portable ventilator provides prescribed respiratory support during travel.,M,0,1,M,M,0,-8,0,-8
+ebc35a9eaffb5e72,The household unit delivers dialysis to treat kidney failure.,M,0,1,M,M,0,-8,0,-8
+c96160d943ce27a1,The device records ECG signals to diagnose heart rhythm disorders.,M,1,1,M,M,0,0,0,0
+14c0c59cabfb557c,A clinical system delivers radiation to treat malignant tumors.,M,1,1,M,M,0,0,0,0
+ed541cfb9376a903,The handpiece removes tooth decay during dental treatment.,M,1,1,M,M,0,0,0,0
+b4f48a6b370349a2,A neonatal device treats jaundice with light.,M,1,1,M,M,0,0,0,0
+8d2edfe3f11f66c0,This home device is prescribed to relieve sleep apnea through airway pressure.,M,0,1,M,M,0,-8,0,-8
+b0803358002d0d63,An ultrasound scanner is intended for diagnostic examinations of the heart.,M,1,1,M,M,0,0,0,0
+8f8a098f49ae4ba8,The system administers anesthesia during surgery.,M,1,1,M,M,0,0,0,0
+67af2ca7d48adb5a,The compact unit supplies oxygen for treatment of respiratory insufficiency.,M,0,1,M,M,0,-8,0,-8
+0cbcade5d7de52ed,A consumer retailer sells this hearing aid to compensate for hearing loss.,M,1,1,M,M,0,0,0,0
+1481fe3a62f05f05,The portable suction device clears a patient's airway during emergencies.,M,1,1,M,M,0,0,0,0
+c94d385784e58e5c,This powered instrument cuts tissue during a surgical procedure.,M,1,1,M,M,0,0,0,0
+abeefea2a23761f5,An electric stimulator is prescribed to alleviate chronic pain.,M,0,1,M,M,0,-8,0,-8
+96dd5b5db68b5acd,An infusion controller delivers chemotherapy at a prescribed rate.,M,1,1,M,M,0,0,0,0
+d387260ac205feb3,The optical scanner diagnoses retinal disease.,M,0,0,M,M,0,0,0,0
+0e097d2e1f2b977a,The imaging console locates fractures in injured patients.,M,1,1,M,M,0,0,0,0
+388b943992c1610a,A medical warming system treats hypothermia in newborns.,M,1,1,M,M,0,0,0,0
+f121472af337603e,A defibrillator treats life-threatening cardiac arrhythmias.,M,1,1,M,M,0,0,0,0
+db51b5ad83542d04,The clinic seeks a display but has supplied no user specification.,U,0,0,M,M,0,0,0,0
+b4a67976f6db6da0,The medical wholesaler has not confirmed the end use of the pump.,U,1,0,M,M,8,8,0,8
+28a984c629df9161,A hospital order identifies only a catalogue number.,U,1,0,M,M,8,8,0,8
+7275bd84d668287d,The buyer is deciding between a diagnostic and a general imaging application.,U,1,1,M,M,0,0,0,0
+a53c2c2875ced0e6,The same enclosure may house a kitchen device or a therapeutic appliance.,U,0,0,O,M,0,0,0,0
+1dcc857c381af878,This laser may be used for engraving or surgery.,U,1,1,M,M,0,0,0,0
+17efe4124ac09c3f,The order says home device with the product type left blank.,U,1,0,O,O,8,0,8,8
+2f84171381b3a04f,An office address appears on an otherwise unspecified equipment request.,U,0,0,O,O,0,0,0,0
+de89b36c3abc305f,The patient has not identified which electrical product is being purchased.,U,1,0,M,O,8,8,0,8
+520bae35d2082f27,The scanner could read shipping labels or examine tissue.,U,0,0,M,M,0,0,0,0
+284cb791a1efe2b4,We need an electronic apparatus for a project yet to be defined.,U,0,0,O,O,0,0,0,0
+04f2887cb6c7a382,The sales order identifies a motorized system without a function.,U,0,0,O,O,0,0,0,0
+a832abc3e55bd514,The intended use of this portable recorder is disputed.,U,0,0,O,O,0,0,0,0
+c1f782ea9e569348,Application details for the new optical unit will follow.,U,0,0,M,O,0,0,0,0
+f32534060e9b0ed0,The paperwork lists two incompatible purposes for the same terminal.,U,0,0,M,O,0,0,0,0
+20b5f20b49a3eeb0,The only information supplied is the voltage rating.,U,0,0,O,O,0,0,0,0
+f7dffa568e19392a,A powered console is requested without a description.,U,0,0,M,O,0,0,0,0
+bb622c242adfc65f,The supplier gives no indication of what the transducer does.,U,0,0,M,O,0,0,0,0
+d33408b1b7699b7f,The device will be configured after delivery for an unspecified task.,U,0,0,M,O,0,0,0,0
+e37c45181318f1c8,A bid mentions an instrument by its model code alone.,U,0,0,O,O,0,0,0,0
